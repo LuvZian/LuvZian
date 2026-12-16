@@ -1,5 +1,9 @@
 <p>
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/header-mobile-motion.svg" />
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/header-motion.svg" />
+  <source media="(prefers-color-scheme: light) and (max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/header-mobile-light-motion.svg" />
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/header-light-motion.svg" />
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/header-mobile.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/header.webp" />
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/header-mobile-light.webp" />
@@ -239,6 +243,10 @@ AI 맞춤형 개발자 매칭과 프로젝트 모집, 개발자 SNS를 결합한
 
 <p>
 <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/footer-mobile-motion.svg" />
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/footer-motion.svg" />
+  <source media="(prefers-color-scheme: light) and (max-width: 600px) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/footer-mobile-light-motion.svg" />
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: no-preference)" srcset="assets/workspace/footer-light-motion.svg" />
   <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/footer-mobile.webp" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/footer.webp" />
   <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/footer-mobile-light.webp" />
