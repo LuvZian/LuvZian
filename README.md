@@ -35,7 +35,7 @@
       <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/pawmento.webp" />
       <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/pawmento-mobile-light.webp" />
       <source media="(prefers-color-scheme: light)" srcset="assets/workspace/pawmento-light.webp" />
-      <img src="assets/workspace/pawmento-light.webp" width="960" alt="PawMento 서비스 소개 슬라이드 전체. 프로젝트명과 소개 문구, 모바일 홈과 기억의 정원 화면이 담겨 있습니다." />
+      <img src="assets/workspace/pawmento-light.webp" width="960" alt="PawMento · Mobile PWA. 소개 문구와 모바일 홈, 기억의 정원 화면을 담은 발표 슬라이드." />
     </picture>
   </a>
 </p>
@@ -90,7 +90,7 @@ AI 맞춤형 개발자 매칭과 프로젝트 모집, 개발자 SNS를 결합한
       <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/devmozip.webp" />
       <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/devmozip-mobile-light.webp" />
       <source media="(prefers-color-scheme: light)" srcset="assets/workspace/devmozip-light.webp" />
-      <img src="assets/workspace/devmozip-light.webp" width="960" alt="데브모집 메인 화면. AI 팀원 추천과 프로젝트 모집 목록을 보여줍니다." />
+      <img src="assets/workspace/devmozip-light.webp" width="960" alt="DevMozip · Web Application. AI 팀원 추천과 프로젝트 모집 목록을 담은 메인 화면." />
     </picture>
   </a>
 </p>
