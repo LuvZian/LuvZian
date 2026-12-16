@@ -1,86 +1,55 @@
-<div align="center">
+# 김선아 · LuvZian
 
-<img src="assets/zian-editorial-banner.png" width="1000" alt="Zian — 검정 고양이와 청록색 잉크로 표현한 개발자 프로필" />
+<p>
+  <img src="assets/profile-terminal.gif" width="760" alt="터미널에서 whoami를 입력하면 LuvZian이 표시됩니다." />
+</p>
 
-<br />
+**Java와 Spring Boot를 중심으로 웹 서비스를 만드는 개발자입니다.**
 
-**사용자의 경험과 서비스의 흐름을 함께 고민하는 개발자, 김선아입니다.**
+사용자가 화면에서 하는 행동이 API와 데이터에 어떻게 이어지는지 살피며 기능을 구현합니다.
 
-작은 불편함을 발견하고, 화면부터 데이터까지 자연스럽게 이어지는 기능을 만듭니다.<br />
-프로젝트에서 마주한 문제를 정리하고, 팀과 함께 더 나은 방향을 찾아갑니다.
+## 프로젝트
 
-[GitHub](https://github.com/LuvZian) &nbsp; / &nbsp; [Selected Projects](#selected-projects) &nbsp; / &nbsp; [Tech Stack](#tech-stack)
+### PawMento · 포멘토
 
-</div>
+**반려동물과 함께한 일상을 사진과 음성으로 기록하고, 지도와 달력에서 다시 돌아보는 서비스입니다.**
 
-<br />
+**팀 리더** · 5인 팀 · 2026.11–12
 
-## Selected Projects
+`Java 21` `Spring Boot 4` `PostgreSQL` `TypeScript` `Next.js` `PWA`
 
-직접 구현하고 다듬어 온 프로젝트들입니다.
+- **일기와 오늘의 질문** · 사진·음성 첨부가 있는 일기와 질문 답변을 구현하고 화면을 API에 연결했습니다.
+- **기억 다시 보기** · 일상 홈의 기록 요약과 기억의 정원에서 지난 기록을 무작위로 보여주는 기능을 구현했습니다.
+- **위치정보 동의** · 사진의 GPS 정보를 일기 위치와 연결하고, 동의한 가족만 위치를 볼 수 있도록 했습니다. 동의를 철회하면 일기 위치와 지도 핀이 삭제되도록 연결했습니다.
 
-<!-- 프로젝트를 추가할 때 아래 PROJECT CARD 블록 전체를 복사하고 링크·역할·기술을 바꿉니다. -->
-<!-- PROJECT CARD START: DevMozip -->
-<table>
-<tr>
-<td width="120" align="center" valign="top">
-<br />
-<a href="https://github.com/likelion-backendschool-9th/DevMozip"><img src="assets/devmozip-logo.svg" width="94" alt="DevMozip 로고" /></a>
-</td>
-<td valign="top">
+[개발 서버](https://pawmento.newlecture.com) · [저장소](https://github.com/likelion-backendschool-9th/pawmento) · [내 PR](https://github.com/likelion-backendschool-9th/pawmento/pulls?q=is%3Apr+author%3ALuvZian)
 
-<sub>01 &nbsp; / &nbsp; TEAM PROJECT</sub>
+### DevMozip · 데브모집
 
-### [DevMozip · 데브모집](https://github.com/likelion-backendschool-9th/DevMozip)
+**개발자가 프로젝트 팀원을 모집하고, 협업 이력과 리뷰를 포트폴리오에 남길 수 있는 서비스입니다.**
 
-**개발자를 연결하고, 함께 만든 경험을 다음 협업으로 이어가는 플랫폼**
-
-프로젝트 모집·지원부터 팀 관리, 포트폴리오와 협업 리뷰까지 연결합니다.
+**팀 프로젝트**
 
 `Java` `Spring Boot` `PostgreSQL` `TypeScript` `Next.js`
 
-**My work** &nbsp; 프로젝트 모집·관리 · 협업 리뷰·신뢰 온도 · 북마크·좋아요 · 프론트엔드 구조·UI
+- **프로젝트 모집·팀 관리** · 공고 등록부터 지원, 승인, 팀원 관리까지 이어지는 화면을 구현하고 API를 연동했습니다.
+- **협업 이력·리뷰** · 프로젝트 활동과 종료 후 리뷰를 연결하고, 리뷰를 신뢰 온도에 반영했습니다.
+- **프론트엔드 구조** · 초기 프로젝트 구조와 공통 UI를 설계하고, 북마크·좋아요를 사용자 목록에 연동했습니다.
 
-[서비스 방문 ↗](https://devmozip.newlecture.com) &nbsp; / &nbsp; [Repository ↗](https://github.com/likelion-backendschool-9th/DevMozip)
-
-</td>
-</tr>
-</table>
+[서비스](https://devmozip.newlecture.com) · [저장소](https://github.com/likelion-backendschool-9th/DevMozip)
 
 <details>
-<summary><strong>DevMozip에서 맡은 구현</strong></summary>
+<summary>DevMozip 프로젝트 모집 화면</summary>
 
-| 영역 | 구현 내용 |
-| --- | --- |
-| 프로젝트 | 공고 생성·수정·삭제, 지원·승인·팀원 관리와 실제 API 연동 |
-| 협업 이력 | 프로젝트 활동, 종료 후 리뷰, 신뢰 온도 반영 |
-| 저장 기능 | 프로젝트 북마크·좋아요와 사용자 목록 연동 |
-| 사용자 경험 | 프론트엔드 초기 구조·공통 UI·디자인 및 화면 이동 개선 |
-
-<a href="https://devmozip.newlecture.com/projects"><img src="assets/devmozip-projects.png" width="1000" alt="DevMozip 실제 프로젝트 모집 화면" /></a>
+<img src="assets/devmozip-projects.png" width="760" alt="DevMozip의 프로젝트 모집 목록 화면" />
 
 </details>
-<!-- PROJECT CARD END -->
 
-<br />
+## 기술 스택
 
-## Tech Stack
-
-프로젝트에서 사용한 기술과 도구입니다.
-
-| 분야 | 사용 기술 |
+| 분야 | 기술 |
 | --- | --- |
-| **Backend** | Java · Spring Boot · Spring Data JPA |
-| **Frontend** | TypeScript · React · Next.js · CSS Modules |
-| **Database** | PostgreSQL · JSONB |
-| **Workflow** | Git · GitHub · Docker · Figma · Notion · Herdr |
-
-<br />
-
----
-
-<div align="center">
-
-<sub>Thoughtful details. Meaningful connections.</sub>
-
-</div>
+| 백엔드 | Java · Spring Boot · Spring Data JPA |
+| 프론트엔드 | TypeScript · React · Next.js |
+| 데이터베이스 | PostgreSQL |
+| 협업·개발 도구 | Git · GitHub · Docker · Figma |
