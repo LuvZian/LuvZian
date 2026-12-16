@@ -7,7 +7,21 @@ Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 �
   <img src="assets/profile-terminal.gif" width="864" alt="LuvZian의 터미널에서 ls ./projects를 실행하면 pawmento/와 devmozip/가 표시됩니다." />
 </picture>
 
-[`cd pawmento/` 포멘토](#pawmento) · [`cd devmozip/` 데브모집](#devmozip) · [기술 스택](#tech-stack)
+<a name="projects"></a>
+
+## `>` 프로젝트
+
+<p>
+  <a href="#pawmento"><img src="assets/pawmento-cover.webp" width="48%" alt="포멘토 상세로 이동. 달력, 추억 지도, 기억의 정원 화면 미리보기." /></a>
+  <a href="#devmozip"><img src="assets/devmozip-cover.webp" width="48%" alt="데브모집 상세로 이동. 개발자 프로젝트 모집 목록 미리보기." /></a>
+</p>
+
+- [**포멘토**](#pawmento) · 5인 팀 리더로서 일기·질문, 사진 위치정보 동의와 가족 공유를 구현했습니다.
+- [**데브모집**](#devmozip) · 프로젝트 모집·지원, 제출 포트폴리오 보존, 협업 리뷰를 구현했습니다.
+
+[기술 스택 ↓](#tech-stack)
+
+---
 
 <a name="pawmento"></a>
 
@@ -91,3 +105,5 @@ Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 �
 | 백엔드 | 프론트엔드 | 데이터베이스 | 협업·개발 도구 |
 | --- | --- | --- | --- |
 | Java · Spring Boot · Spring Data JPA | TypeScript · React · Next.js | PostgreSQL | Git · GitHub · Docker · Figma |
+
+[`cd ./projects` 프로젝트 목록으로 ↑](#projects)
