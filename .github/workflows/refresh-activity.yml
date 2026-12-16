@@ -1,0 +1,33 @@
+name: Refresh contribution graph
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - name: Render public GitHub contributions
+        run: python3 scripts/render-github-activity.py
+      - name: Publish changed graph
+        run: |
+          git add assets/workspace/activity.svg assets/workspace/activity-mobile.svg \
+            assets/workspace/activity-light.svg assets/workspace/activity-mobile-light.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" \
+            -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Refresh public contribution graph"
+          git push origin HEAD:refs/heads/main

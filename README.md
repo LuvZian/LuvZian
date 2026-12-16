@@ -1,13 +1,18 @@
+<p>
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/workspace/header-mobile.webp" />
-  <img src="assets/workspace/header.webp" width="960" alt="Zian's Workspace. 김선아 | LuvZian. Full-Stack Developer. From curiosity to meaningful experiences. A little curiosity, one more commit. 청록색 눈을 가진 검은 고양이가 옆에 있습니다." />
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/header-mobile.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/header.webp" />
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/header-mobile-light.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/workspace/header-light.webp" />
+  <img src="assets/workspace/header-light.webp" width="960" alt="Zian's Workspace. 김선아 | LuvZian. Full-Stack Developer. From curiosity to meaningful experiences. A little curiosity, one more commit. 청록색 눈을 가진 검은 고양이가 작업실 책상에 앉아 있습니다." />
 </picture>
+</p>
 
-[About](#about) · [Projects](#projects) · [Tech Stack](#tech-stack) · [Activity](#activity) · [Education](#education) · [Contact](#contact)
+[About Me](#about) · [Featured Projects](#projects) · [Tech Stack](#tech-stack) · [Activity](#activity) · [Education](#education)
 
 <a name="about"></a>
 
-## `> whoami`
+## `>` About Me
 
 **사용자의 경험에서 문제를 발견하고, 서비스 기획부터 UI/UX 설계, 프론트엔드와 백엔드 구현까지 연결하는 풀스택 개발자입니다.**
 
@@ -15,7 +20,7 @@
 
 <a name="projects"></a>
 
-## `> ls ./projects`
+## `>` Featured Projects
 
 ### PawMento | 포멘토
 
@@ -23,20 +28,54 @@
 
 **팀 리더** · 5인 팀 · 2026.11–12
 
-<a href="https://pawmento.newlecture.com/">
+<p>
+  <a href="assets/workspace/pawmento-presentation-slide.jpg">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/pawmento-mobile.webp" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/pawmento.webp" />
+      <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/pawmento-mobile-light.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/workspace/pawmento-light.webp" />
+      <img src="assets/workspace/pawmento-light.webp" width="960" alt="PawMento 서비스 소개 슬라이드 전체. 프로젝트명과 소개 문구, 모바일 홈과 기억의 정원 화면이 담겨 있습니다." />
+    </picture>
+  </a>
+</p>
+
+<p>
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/workspace/pawmento-mobile.webp" />
-    <img src="assets/workspace/pawmento.webp" width="880" alt="포멘토 모바일 홈 화면. 반려동물의 사진으로 만든 기록과 오늘의 질문을 볼 수 있습니다." />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/java.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/java-light.png" />
+    <img src="assets/stack/java-light.png" width="58" height="25" alt="Java" />
   </picture>
-</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/spring-boot.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/spring-boot-light.png" />
+    <img src="assets/stack/spring-boot-light.png" width="107" height="25" alt="Spring Boot" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/postgresql-light.png" />
+    <img src="assets/stack/postgresql-light.png" width="100" height="25" alt="PostgreSQL" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/typescript-light.png" />
+    <img src="assets/stack/typescript-light.png" width="100" height="25" alt="TypeScript" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/nextjs.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/nextjs-light.png" />
+    <img src="assets/stack/nextjs-light.png" width="79" height="25" alt="Next.js" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/pwa.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/pwa-light.png" />
+    <img src="assets/stack/pwa-light.png" width="51" height="25" alt="PWA" />
+  </picture>
+</p>
 
-- **기획·UI/UX** · 반려동물의 일상과 기억을 다시 보는 흐름을 설계하고, 일기·질문·기억의 정원 화면을 구현했습니다. [모바일 화면 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/241)
-- **풀스택 개발** · 일기와 오늘의 질문에 사진·음성을 첨부할 수 있도록 화면을 API에 연동했습니다. [일기 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/431) · [질문 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/552)
-- **위치정보 동의** · 저장 직전에 동의 상태를 재확인하고, 철회 시 일기와 사진을 보존하면서 위치·지도 핀을 지우도록 구현했습니다. [저장 검증 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/1122) · [철회 처리 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/1135)
+[GitHub](https://github.com/likelion-backendschool-9th/pawmento) · [서비스](https://pawmento.newlecture.com/) · [개인 PR](https://github.com/likelion-backendschool-9th/pawmento/pulls?q=is%3Apr+author%3ALuvZian)
 
-`Java` `Spring Boot` `PostgreSQL` `TypeScript` `Next.js` `PWA`
-
-[서비스](https://pawmento.newlecture.com/) · [GitHub](https://github.com/likelion-backendschool-9th/pawmento) · [내 PR](https://github.com/likelion-backendschool-9th/pawmento/pulls?q=is%3Apr+author%3ALuvZian)
+---
 
 ### DevMozip | 데브모집
 
@@ -44,70 +83,166 @@ AI 맞춤형 개발자 매칭과 프로젝트 모집, 개발자 SNS를 결합한
 
 **프로젝트 모집·협업 기능 개발** · 4인 팀 · 2026.10–11 · 배포 종료
 
-<a href="https://github.com/likelion-backendschool-9th/DevMozip#서비스-화면">
+<p>
+  <a href="assets/workspace/devmozip-main-screenshot.webp">
+    <picture>
+      <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/devmozip-mobile.webp" />
+      <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/devmozip.webp" />
+      <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/devmozip-mobile-light.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/workspace/devmozip-light.webp" />
+      <img src="assets/workspace/devmozip-light.webp" width="960" alt="데브모집 메인 화면. AI 팀원 추천과 프로젝트 모집 목록을 보여줍니다." />
+    </picture>
+  </a>
+</p>
+
+<p>
   <picture>
-    <source media="(max-width: 600px)" srcset="assets/workspace/devmozip-mobile.webp" />
-    <img src="assets/workspace/devmozip.webp" width="880" alt="데브모집 프로젝트 모집 화면. 직군과 기술 스택으로 모집 공고를 검색할 수 있습니다." />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/java.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/java-light.png" />
+    <img src="assets/stack/java-light.png" width="58" height="25" alt="Java" />
   </picture>
-</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/spring-boot.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/spring-boot-light.png" />
+    <img src="assets/stack/spring-boot-light.png" width="107" height="25" alt="Spring Boot" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/postgresql-light.png" />
+    <img src="assets/stack/postgresql-light.png" width="100" height="25" alt="PostgreSQL" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/typescript-light.png" />
+    <img src="assets/stack/typescript-light.png" width="100" height="25" alt="TypeScript" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/nextjs.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/nextjs-light.png" />
+    <img src="assets/stack/nextjs-light.png" width="79" height="25" alt="Next.js" />
+  </picture>
+</p>
 
-- **모집·협업** · 공고 작성부터 지원·승인과 팀원 관리까지 연결했습니다. 참여 이력과 종료 후 리뷰가 프로필에 반영되도록 구현했습니다. [지원·팀원 관리](https://github.com/likelion-backendschool-9th/DevMozip/blob/develop/docs/project-applications.md) · [활동 연동 PR](https://github.com/likelion-backendschool-9th/DevMozip/pull/124)
-- **제출본 보존** · 원본 포트폴리오가 수정돼도 지원 당시 내용을 확인할 수 있도록, 지원서와 JSONB 스냅샷을 한 트랜잭션에 저장했습니다. [구현 커밋](https://github.com/likelion-backendschool-9th/DevMozip/commit/ccd690d6)
-
-`Java` `Spring Boot` `PostgreSQL` `TypeScript` `Next.js`
-
-[GitHub](https://github.com/likelion-backendschool-9th/DevMozip) · [내 PR](https://github.com/likelion-backendschool-9th/DevMozip/pulls?q=is%3Apr+author%3ALuvZian)
+[GitHub](https://github.com/likelion-backendschool-9th/DevMozip) · [개인 PR](https://github.com/likelion-backendschool-9th/DevMozip/pulls?q=is%3Apr+author%3ALuvZian)
 
 <a name="tech-stack"></a>
 
-## Tech Stack
+## `>` Tech Stack
 
 <p>
   <strong>Backend</strong><br />
-  <img src="assets/stack/java.png" height="24" alt="Java" />
-  <img src="assets/stack/spring-boot.png" height="24" alt="Spring Boot" />
-  <img src="assets/stack/spring-data-jpa.png" height="24" alt="Spring Data JPA" />
-  <img src="assets/stack/spring-security.png" height="24" alt="Spring Security" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/java.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/java-light.png" />
+    <img src="assets/stack/java-light.png" width="58" height="25" alt="Java" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/spring-boot.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/spring-boot-light.png" />
+    <img src="assets/stack/spring-boot-light.png" width="107" height="25" alt="Spring Boot" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/spring-data-jpa.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/spring-data-jpa-light.png" />
+    <img src="assets/stack/spring-data-jpa-light.png" width="135" height="25" alt="Spring Data JPA" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/spring-security.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/spring-security-light.png" />
+    <img src="assets/stack/spring-security-light.png" width="135" height="25" alt="Spring Security" />
+  </picture>
 </p>
 <p>
   <strong>Frontend</strong><br />
-  <img src="assets/stack/javascript.png" height="24" alt="JavaScript" />
-  <img src="assets/stack/typescript.png" height="24" alt="TypeScript" />
-  <img src="assets/stack/react.png" height="24" alt="React" />
-  <img src="assets/stack/nextjs.png" height="24" alt="Next.js" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/javascript.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/javascript-light.png" />
+    <img src="assets/stack/javascript-light.png" width="100" height="25" alt="JavaScript" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/typescript.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/typescript-light.png" />
+    <img src="assets/stack/typescript-light.png" width="100" height="25" alt="TypeScript" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/react.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/react-light.png" />
+    <img src="assets/stack/react-light.png" width="65" height="25" alt="React" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/nextjs.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/nextjs-light.png" />
+    <img src="assets/stack/nextjs-light.png" width="79" height="25" alt="Next.js" />
+  </picture>
 </p>
 <p>
   <strong>Database &amp; Infrastructure</strong><br />
-  <img src="assets/stack/postgresql.png" height="24" alt="PostgreSQL" />
-  <img src="assets/stack/docker.png" height="24" alt="Docker" />
-  <img src="assets/stack/docker-compose.png" height="24" alt="Docker Compose" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/postgresql-light.png" />
+    <img src="assets/stack/postgresql-light.png" width="100" height="25" alt="PostgreSQL" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/docker-light.png" />
+    <img src="assets/stack/docker-light.png" width="72" height="25" alt="Docker" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker-compose.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/docker-compose-light.png" />
+    <img src="assets/stack/docker-compose-light.png" width="128" height="25" alt="Docker Compose" />
+  </picture>
 </p>
 <p>
   <strong>Design &amp; Collaboration</strong><br />
-  <img src="assets/stack/git.png" height="24" alt="Git" />
-  <img src="assets/stack/github.png" height="24" alt="GitHub" />
-  <img src="assets/stack/figma.png" height="24" alt="Figma" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/git.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/git-light.png" />
+    <img src="assets/stack/git-light.png" width="51" height="25" alt="Git" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/github.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/github-light.png" />
+    <img src="assets/stack/github-light.png" width="72" height="25" alt="GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack/figma.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack/figma-light.png" />
+    <img src="assets/stack/figma-light.png" width="65" height="25" alt="Figma" />
+  </picture>
 </p>
 
 <a name="activity"></a>
 
-## GitHub Activity
+## `>` GitHub Activity
 
-<a href="https://github.com/LuvZian?tab=overview"><img src="assets/workspace/activity.webp" width="660" alt="GitHub 공개 기여 그래프. 2026년 6월 21일부터 12월 16일까지 1,131건의 기여가 42일에 걸쳐 기록됐습니다." /></a>
+<p>
+<a href="https://github.com/LuvZian?tab=overview">
+  <picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/activity-mobile.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/activity.svg" />
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/activity-mobile-light.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/workspace/activity-light.svg" />
+  <img src="assets/workspace/activity-light.svg" width="960" alt="최근 26주간의 GitHub 공개 기여 그래프. 날짜와 기여 수는 그래프에 표시됩니다." />
+</picture>
+</a>
+</p>
 
 [최신 활동 보기](https://github.com/LuvZian?tab=overview)
 
 <a name="education"></a>
 
-## Education
+## `>` Education
 
 - **소프트웨어공학 전공**
 - **멋쟁이사자처럼 | 백엔드 부트캠프 26기** · Java & Spring · 2026.07–2026.12 수료
 
-<a name="contact"></a>
-
-## Contact
-
-[GitHub · @LuvZian](https://github.com/LuvZian)
-
-<img src="assets/workspace/footer.webp" width="670" alt="작업실 한편에서 쉬는 검은 고양이. A little curiosity, one more commit." />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/footer-mobile.webp" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/footer.webp" />
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/footer-mobile-light.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/workspace/footer-light.webp" />
+  <img src="assets/workspace/footer-light.webp" width="960" alt="작업실 책상에서 잠든 검은 고양이. A little curiosity, one more commit. From curiosity to meaningful experiences." />
+</picture>
+</p>
