@@ -1,6 +1,6 @@
 # 김선아 · LuvZian
 
-Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 서비스를 만듭니다.
+Java와 Spring Boot를 중심으로 웹 서비스를 개발합니다.
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-terminal-static.png" />
@@ -16,23 +16,15 @@ Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 �
   <a href="#devmozip"><img src="assets/devmozip-cover.webp" width="48%" alt="데브모집 상세로 이동. 개발자 프로젝트 모집 목록 미리보기." /></a>
 </p>
 
-- [**포멘토**](#pawmento) · 5인 팀 리더로서 일기·질문, 사진 위치정보 동의와 가족 공유를 구현했습니다.
-- [**데브모집**](#devmozip) · 프로젝트 모집·지원, 제출 포트폴리오 보존, 협업 리뷰를 구현했습니다.
-
-[기술 스택 ↓](#tech-stack)
-
----
-
 <a name="pawmento"></a>
 
-## `>` PawMento · 포멘토
+### PawMento · 포멘토
 
-**반려동물과 보낸 하루를 사진과 목소리로 기록하고, 달력과 지도에서 다시 만나는 모바일 웹 서비스**
+반려동물과 보낸 하루를 사진과 음성으로 기록하고, 달력과 지도에서 다시 보는 서비스입니다.
 
-**팀 리더** · 5인 팀 · 2026.11–12<br />
-**담당** · 일기·오늘의 질문, 사진 위치·가족 공유, 일상 홈·기억의 정원
+**팀 리더** · 5인 팀 · 2026.11–12
 
-[개발 서버](https://pawmento.newlecture.com) · [프로젝트 저장소](https://github.com/likelion-backendschool-9th/pawmento) · [내 PR](https://github.com/likelion-backendschool-9th/pawmento/pulls?q=is%3Apr+author%3ALuvZian)
+[서비스](https://pawmento.newlecture.com) · [저장소](https://github.com/likelion-backendschool-9th/pawmento) · [내 PR](https://github.com/likelion-backendschool-9th/pawmento/pulls?q=is%3Apr+author%3ALuvZian)
 
 <table>
   <thead>
@@ -47,30 +39,27 @@ Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 �
   </tbody>
 </table>
 
-### 맡은 구현
+#### 주요 기여
 
-- **일기와 오늘의 질문** · 일기와 질문 답변에 사진·음성을 첨부할 수 있도록 작성·수정 화면과 API를 연결했습니다. 일기는 달력에서, 지난 답변은 질문 회차별로 다시 볼 수 있게 했습니다. [일기 문서](https://github.com/likelion-backendschool-9th/pawmento/blob/develop/docs/diary/README.md) · [질문 답변 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/541) · [첨부 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/552)
-- **사진 위치와 가족 공유** · 동의한 사용자의 사진 GPS를 일기 위치에 연결하고 추억 지도에 핀으로 표시했습니다. 공유에 동의한 기록의 위치만 조회 권한이 있는 가족에게 표시했습니다. [가족 위치 조회 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/1118)
-- **일상 홈과 기억의 정원** · 홈에 최근 일기를 요약해 보여주고, 정원에서 나비를 누르면 저장해 둔 기록 한 편을 무작위로 다시 볼 수 있도록 조회 API와 화면을 구현했습니다. [정원 API PR](https://github.com/likelion-backendschool-9th/pawmento/pull/726) · [화면 연결 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/740)
+- **일기·오늘의 질문** · 사진과 음성 첨부를 화면과 API에 연결하고, 달력과 질문 회차별 조회를 구현했습니다.
+- **추억 지도** · 사진 GPS를 일기에 연결하고, 공유에 동의한 기록의 위치를 권한이 있는 가족에게 표시했습니다.
+- **일상 홈·기억의 정원** · 홈에 최근 일기를 요약하고, 정원에서 지난 기록을 무작위로 불러오는 화면과 API를 구현했습니다.
 
-### 기술 결정 · 위치 저장과 동의 철회
+#### 구현 사례 · 위치정보 동의 철회
 
-일기를 작성하는 도중 위치정보 동의를 철회하면, 작성 시작 시점의 권한으로 위치가 다시 저장될 수 있습니다. 저장 직전에 현재 동의 상태를 재확인하고, 철회 요청을 처리할 때 일기와 사진은 보존하면서 좌표·장소명·지도 핀을 삭제하도록 연결했습니다. [저장 검증 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/1122) · [철회 처리 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/1135)
+일기 위치를 저장하기 직전에 동의 상태를 다시 확인합니다. 동의를 철회하면 일기와 사진은 보존하고 좌표·장소명·지도 핀을 삭제하도록 구현했습니다.
 
-`Java 21` · `Spring Boot 4` · `PostgreSQL` · `Next.js` · `TypeScript` · `PWA`
-
----
+[저장 검증 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/1122) · [철회 처리 PR](https://github.com/likelion-backendschool-9th/pawmento/pull/1135)
 
 <a name="devmozip"></a>
 
-## `>` DevMozip · 데브모집
+### DevMozip · 데브모집
 
-**사이드 프로젝트의 팀원 모집부터 지원·팀 구성, 협업 리뷰까지 이어지는 개발자 협업 플랫폼**
+개발자가 사이드 프로젝트 팀원을 모집하고, 협업 이력과 리뷰를 남기는 서비스입니다.
 
-**4인 팀 프로젝트**<br />
-**담당** · 프로젝트 모집·관리, 활동·협업 리뷰·신뢰 온도, 북마크, 메인 화면·프론트엔드 구조
+**프로젝트 개발** · 4인 팀
 
-[배포 서비스](https://devmozip.newlecture.com) · [프로젝트 저장소](https://github.com/likelion-backendschool-9th/DevMozip) · [내 PR](https://github.com/likelion-backendschool-9th/DevMozip/pulls?q=is%3Apr+author%3ALuvZian)
+[서비스](https://devmozip.newlecture.com) · [저장소](https://github.com/likelion-backendschool-9th/DevMozip) · [내 PR](https://github.com/likelion-backendschool-9th/DevMozip/pulls?q=is%3Apr+author%3ALuvZian)
 
 <table>
   <thead>
@@ -84,26 +73,22 @@ Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 �
   </tbody>
 </table>
 
-### 맡은 구현
+#### 주요 기여
 
-- **모집과 지원자 관리** · 모집 공고 생성·수정부터 지원서 접수, 승인·거절, 팀원 관리까지 이어지는 흐름을 구현하고 화면을 실제 API에 연결했습니다. [지원 흐름 문서](https://github.com/likelion-backendschool-9th/DevMozip/blob/develop/docs/project-applications.md)
-- **협업 활동과 리뷰** · 참여 프로젝트가 프로필 활동에 남도록 연결했습니다. 프로젝트가 종료되면 팀원이 협업 리뷰를 작성할 수 있게 하고 그 결과를 프로필의 신뢰 온도에 반영했습니다. [활동 연동 PR](https://github.com/likelion-backendschool-9th/DevMozip/pull/124) · [리뷰 문서](https://github.com/likelion-backendschool-9th/DevMozip/blob/develop/docs/project-reviews.md)
-- **메인 화면과 공통 UI** · 메인 페이지와 프론트엔드 초기 구조, 공통 UI를 설계했습니다. 프로젝트 북마크와 좋아요를 저장 목록과 연결했습니다. [팀원별 담당 영역](https://github.com/likelion-backendschool-9th/DevMozip#팀원-소개) · [북마크 문서](https://github.com/likelion-backendschool-9th/DevMozip/blob/develop/docs/project-bookmarks.md)
+- **모집·지원** · 공고 작성, 지원자 승인·거절, 팀원 관리 화면을 API에 연결했습니다.
+- **활동·협업 리뷰** · 참여 이력을 프로필과 연결하고, 프로젝트 종료 후 작성한 리뷰를 신뢰 온도에 반영했습니다.
+- **메인 화면·공통 UI** · 프론트엔드 초기 구조와 공통 UI를 설계하고, 북마크·좋아요를 저장 목록에 연결했습니다.
 
-### 기술 결정 · 지원 당시 포트폴리오 보존
+#### 구현 사례 · 제출 포트폴리오 보존
 
-지원자가 원본 포트폴리오를 수정하거나 삭제해도 주최자가 지원 당시 내용을 확인할 수 있도록, 제출 시점의 내용을 JSONB 스냅샷으로 저장했습니다. 지원서와 스냅샷을 한 트랜잭션으로 저장해 제출본 저장에 실패하면 지원서도 롤백되도록 했습니다. [구현 커밋](https://github.com/likelion-backendschool-9th/DevMozip/commit/ccd690d6) · [스냅샷 설계](https://github.com/likelion-backendschool-9th/DevMozip/blob/develop/docs/project-portfolio-snapshots.md)
+원본이 바뀌어도 지원 당시 내용을 열람할 수 있도록 제출본을 JSONB 스냅샷으로 저장했습니다. 지원서와 제출본은 한 트랜잭션에서 저장하며, 실패하면 함께 롤백됩니다.
 
-`Java 21` · `Spring Boot` · `PostgreSQL` · `Next.js` · `TypeScript` · `CSS Modules`
-
----
+[구현 커밋](https://github.com/likelion-backendschool-9th/DevMozip/commit/ccd690d6) · [설계 문서](https://github.com/likelion-backendschool-9th/DevMozip/blob/develop/docs/project-portfolio-snapshots.md)
 
 <a name="tech-stack"></a>
 
 ## `>` 기술 스택
 
-| 백엔드 | 프론트엔드 | 데이터베이스 | 협업·개발 도구 |
+| 백엔드 | 프론트엔드 | 데이터베이스 | 개발 도구 |
 | --- | --- | --- | --- |
-| Java · Spring Boot · Spring Data JPA | TypeScript · React · Next.js | PostgreSQL | Git · GitHub · Docker · Figma |
-
-[`cd ./projects` 프로젝트 목록으로 ↑](#projects)
+| Java 21 · Spring Boot 4 · Spring Data JPA | TypeScript · React · Next.js | PostgreSQL | Git · GitHub · Docker · Figma |
