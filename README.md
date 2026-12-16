@@ -12,17 +12,13 @@
 </picture>
 </p>
 
-[About Me](#about) · [Featured Projects](#projects) · [Tech Stack](#tech-stack) · [Activity](#activity) · [Education](#education)
-
-<a name="about"></a>
+[About Me](#user-content--about-me) · [Featured Projects](#user-content--featured-projects) · [Tech Stack](#user-content--tech-stack) · [Activity](#user-content--github-activity) · [Education](#user-content--education)
 
 ## `>` About Me
 
 **사용자의 경험에서 문제를 발견하고, 서비스 기획부터 UI/UX 설계, 프론트엔드와 백엔드 구현까지 연결하는 풀스택 개발자입니다.**
 
-직접 겪은 불편함에서 출발해 사용자가 거치는 흐름을 그려 봅니다. 문제의 원인과 설계 이유를 팀과 공유하고, 수정하고 확장하기 쉬운 구조를 고민합니다. 낯선 기술은 작은 실험으로 익힙니다.
-
-<a name="projects"></a>
+기술 자체보다 기술을 통해 어떤 문제를 해결할 수 있는지 고민합니다. 사용자에게 편리한 경험을 제공하고, 팀원과 함께 지속적으로 개선할 수 있는 서비스를 만들어 나가고자 합니다.
 
 ## `>` Featured Projects
 
@@ -33,13 +29,13 @@
 **팀 리더** · 5인 팀 · 2026.11–12
 
 <p>
-  <a href="assets/workspace/pawmento-presentation-slide.jpg">
+  <a href="assets/workspace/pawmento-representative.png">
     <picture>
       <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/workspace/pawmento-mobile.webp" />
       <source media="(prefers-color-scheme: dark)" srcset="assets/workspace/pawmento.webp" />
       <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="assets/workspace/pawmento-mobile-light.webp" />
       <source media="(prefers-color-scheme: light)" srcset="assets/workspace/pawmento-light.webp" />
-      <img src="assets/workspace/pawmento-light.webp" width="960" alt="PawMento · Mobile PWA. 소개 문구와 모바일 홈, 기억의 정원 화면을 담은 발표 슬라이드." />
+      <img src="assets/workspace/pawmento-light.webp" width="960" alt="PawMento 서비스 소개. 포멘토 로고와 소개 문구, 모바일 홈과 기억의 정원 화면이 담겨 있습니다." />
     </picture>
   </a>
 </p>
@@ -129,8 +125,6 @@ AI 맞춤형 개발자 매칭과 프로젝트 모집, 개발자 SNS를 결합한
 
 [GitHub](https://github.com/likelion-backendschool-9th/DevMozip) · [개인 PR](https://github.com/likelion-backendschool-9th/DevMozip/pulls?q=is%3Apr+author%3ALuvZian)
 
-<a name="tech-stack"></a>
-
 ## `>` Tech Stack
 
 <p>
@@ -216,8 +210,6 @@ AI 맞춤형 개발자 매칭과 프로젝트 모집, 개발자 SNS를 결합한
   </picture>
 </p>
 
-<a name="activity"></a>
-
 ## `>` GitHub Activity
 
 <p>
@@ -233,8 +225,6 @@ AI 맞춤형 개발자 매칭과 프로젝트 모집, 개발자 SNS를 결합한
 </p>
 
 [최신 활동 보기](https://github.com/LuvZian?tab=overview)
-
-<a name="education"></a>
 
 ## `>` Education
 
