@@ -5,9 +5,9 @@
 ```markdown
 ### 프로젝트명 · 한글 이름
 
-<a href="서비스_URL"><img src="assets/대표_이미지.webp" width="560" alt="대표 화면 설명" /></a>
-
 서비스의 용도를 한 문장으로 소개합니다.
+
+<a href="서비스_URL"><img src="assets/대표_이미지.webp" width="560" alt="대표 화면 설명" /></a>
 
 **역할** · 팀 규모 · 기간<br />
 [서비스](서비스_URL) · [저장소](저장소_URL) · [내 PR](PR_목록_URL)
