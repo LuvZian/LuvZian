@@ -17,7 +17,7 @@
 
 ### PawMento · 포멘토
 
-반려동물과 보낸 하루를 사진과 음성으로 기록하고, 달력과 지도에서 다시 보는 서비스입니다.
+반려동물의 생애 전반을 기록하고 소중한 추억을 보존하는 AI 기반 반려동물 기록·추모 플랫폼
 
 <a href="https://pawmento.newlecture.com"><img src="assets/pawmento-cover.webp" width="560" alt="포멘토 홈 화면. 반려동물 사진과 오늘의 질문을 보여줍니다." /></a>
 
@@ -28,7 +28,7 @@
 
 ### DevMozip · 데브모집
 
-사이드 프로젝트 팀원을 모집하고, 협업 이력과 리뷰를 남기는 개발자 플랫폼입니다.
+AI 맞춤형 개발자 매칭과 프로젝트 모집, 개발자 SNS를 결합한 통합 협업 플랫폼
 
 <a href="https://devmozip.newlecture.com"><img src="assets/devmozip-cover.webp" width="560" alt="데브모집의 프로젝트 모집 목록 화면" /></a>
 
