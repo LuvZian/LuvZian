@@ -2,13 +2,16 @@
 
 Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 서비스를 만듭니다.
 
-<p><img src="assets/profile-terminal.gif" width="420" alt="터미널에서 whoami를 입력하면 LuvZian이 표시됩니다." /></p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-terminal-static.png" />
+  <img src="assets/profile-terminal.gif" width="864" alt="LuvZian의 터미널에서 ls ./projects를 실행하면 pawmento/와 devmozip/가 표시됩니다." />
+</picture>
 
-[포멘토](#pawmento) · [데브모집](#devmozip) · [기술 스택](#tech-stack)
+[`cd pawmento/` 포멘토](#pawmento) · [`cd devmozip/` 데브모집](#devmozip) · [기술 스택](#tech-stack)
 
 <a name="pawmento"></a>
 
-## PawMento · 포멘토
+## `>` PawMento · 포멘토
 
 **반려동물과 보낸 하루를 사진과 목소리로 기록하고, 달력과 지도에서 다시 만나는 모바일 웹 서비스**
 
@@ -46,7 +49,7 @@ Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 �
 
 <a name="devmozip"></a>
 
-## DevMozip · 데브모집
+## `>` DevMozip · 데브모집
 
 **사이드 프로젝트의 팀원 모집부터 지원·팀 구성, 협업 리뷰까지 이어지는 개발자 협업 플랫폼**
 
@@ -83,7 +86,7 @@ Java와 Spring Boot를 중심으로 화면, API, 데이터를 연결하는 웹 �
 
 <a name="tech-stack"></a>
 
-## 기술 스택
+## `>` 기술 스택
 
 | 백엔드 | 프론트엔드 | 데이터베이스 | 협업·개발 도구 |
 | --- | --- | --- | --- |
