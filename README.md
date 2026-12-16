@@ -1,8 +1,6 @@
 # 김선아 · LuvZian
 
-**Java와 Spring Boot로 API를 개발하고, Next.js로 사용자 화면을 연결합니다.**
-
-화면에서 시작한 작업이 데이터 저장과 권한 처리까지 일관되게 이어지도록 구현합니다. 포멘토에서는 팀 리더로 일기와 가족 위치 공유를 맡았고, 데브모집에서는 프로젝트 모집·지원과 협업 리뷰를 개발했습니다.
+**직접 겪은 불편함을 바탕으로 서비스를 기획하고, 화면부터 서버까지 구현하는 풀스택 개발자입니다.**
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-terminal-static.png" />
